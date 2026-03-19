@@ -126,7 +126,7 @@ export function HeroSection() {
         className="absolute inset-0 w-full h-full"
       >
         <Image
-          src="/images/hero-bg.jpg"
+          src="/images/hero-bg.png"
           alt="Fashion editorial"
           fill
           priority
